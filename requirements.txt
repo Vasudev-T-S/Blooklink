@@ -1,0 +1,5 @@
+﻿streamlit>=1.30.0
+streamlit-option-menu>=0.3.6
+streamlit-geolocation>=0.0.8
+pandas>=2.0.0
+mysql-connector-python>=8.0.0

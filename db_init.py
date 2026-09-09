@@ -1,7 +1,11 @@
+import os
 import mysql.connector
 
 def get_connection():
-    con = mysql.connector.connect(host='localhost', user='root', password='root@123')
+    host = os.getenv("DB_HOST", "localhost")
+    user = os.getenv("DB_USER", "root")
+    password = os.getenv("DB_PASSWORD", "root@123")
+    con = mysql.connector.connect(host=host, user=user, password=password)
     cu = con.cursor()
     cu.execute("CREATE DATABASE IF NOT EXISTS bloodlink")
     cu.execute("USE bloodlink")
